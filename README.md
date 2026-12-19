@@ -1,4 +1,4 @@
-# SPOOFED SKIN TOOL — Oficial (v1.3.0)
+# SPOOFED SKIN TOOL
 
 Repositorio oficial de actualizaciones automáticas de **SPOOFED SKIN TOOL**.
 
