@@ -19,8 +19,6 @@ Descarga directa del **Instalador Oficial** de Spoofed (Windows x64, un solo arc
 3. Si Windows SmartScreen muestra un aviso por ser un ejecutable sin firma de pago, elige **Más información → Ejecutar de todas formas**.
 4. La app se actualiza sola al iniciar cuando hay una versión nueva publicada aquí.
 
-> El archivo `.exe` no se sube con «Add file → Upload files» porque GitHub rechaza los ejecutables y los archivos grandes: se publica como **asset de una Release**, que es lo que enlazan estos botones.
-
 ## Versiones y Releases
 
 - **[Todas las versiones (Releases)](https://github.com/exeexee24-bot/actualizaciones-skin-tools-/releases)**
