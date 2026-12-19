@@ -1,4 +1,4 @@
-# Spoofed — Editor de texturas RPF para FiveM / GTA V
+# SPOOFED SKIN TOOL
 
 <p align="center">
   <a href="https://github.com/exeexee24-bot/actualizaciones-skin-tools-/releases/latest/download/Spoofed.exe">
@@ -13,21 +13,3 @@ Descarga directa del **Instalador Oficial** de Spoofed (Windows x64, un solo arc
 ## Instalador Oficial (Setup)
 
 **[Instalador Oficial (Setup) — Spoofed.exe](https://github.com/exeexee24-bot/actualizaciones-skin-tools-/releases/latest/download/Spoofed.exe)**
-
-1. Pulsa el enlace anterior y guarda **Spoofed.exe** en tu PC.
-2. Ejecútalo con doble clic (es portable: puedes moverlo o copiarlo donde quieras).
-3. Si Windows SmartScreen muestra un aviso por ser un ejecutable sin firma de pago, elige **Más información → Ejecutar de todas formas**.
-4. La app se actualiza sola al iniciar cuando hay una versión nueva publicada aquí.
-
-## Versiones y Releases
-
-- **[Todas las versiones (Releases)](https://github.com/exeexee24-bot/actualizaciones-skin-tools-/releases)**
-- **[Última versión publicada](https://github.com/exeexee24-bot/actualizaciones-skin-tools-/releases/latest)**
-
-## Novedades de v1.3.0
-
-- Arreglado el cuelgue de la GPU en FiveM (`nvwgf2umx.dll+16847A7`) al dibujar el arma con amuleto: materiales, tangentes (W = +1), estructuras limpias y texturas DXT5/DXT1 con mipmaps iguales a Trigger Skin Tools.
-- Actualizaciones automáticas: descarga e instalación automática al iniciar, con verificación SHA-256.
-- Tarjeta «Actualizaciones automáticas» sin mostrar el repositorio ni la descripción pública.
-
-**Hay que volver a hornear el RPF** en la app para que la skin corregida entre al juego.
