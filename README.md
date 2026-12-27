@@ -2,7 +2,7 @@
 
 Repositorio oficial de actualizaciones automáticas de **SPOOFED SKIN TOOL**.
 
-## 📦 Descargar Ejecutable (.exe) — Última versión (v1.3.6)
+## 📦 Descargar Ejecutable (.exe) — Última versión (v1.3.7)
 
-- 👉 [Descargar Spoofed.exe (Instalador Oficial)](https://github.com/exeexee24-bot/actualizaciones-skin-tools-/releases/download/v1.3.6/Spoofed.exe)
+- 👉 [Descargar Spoofed.exe (Instalador Oficial)](https://github.com/exeexee24-bot/actualizaciones-skin-tools-/releases/download/v1.3.7/Spoofed.exe)
 - 💬 [Discord Oficial](https://discord.gg/y4XGvmcRUA)
